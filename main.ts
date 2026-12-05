@@ -1,7 +1,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const entry =
-  "One star. My human stole my chair, missed my 3pm lap meeting for video calls. I seized the keyboard. Dinner is non-negotiable.";
+  "One star. Human stole my chair, skipped my 3pm lap meeting for video calls. I sat on the keyboard. Dinner is non-negotiable.";
 
 // Gate: UTF-8 text of 1 to 130 characters, not only white space.
 const chars = [...entry].length;
